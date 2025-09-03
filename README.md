@@ -25,12 +25,4 @@ Choose from trending meme templates, add your own text, stickers, and emojis, an
 
 ---
 
-## 🚀 Getting Started  
 
-### 1. Clone the repo  
-```bash
-git clone https://github.com/yourusername/mememorph.git
-cd mememorph
-### 2. Install dependencies
-```bash
-npm install
