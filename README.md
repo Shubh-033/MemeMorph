@@ -1,3 +1,6 @@
+## 🌐 Live Preview  
+Experience MemeMorph live here: **[🔗 MemeMorph Demo](https://meme-morph.vercel.app/)** 
+
 # 🎭 MemeMorph – Your Ideas, Instantly Memefied!  
 
 MemeMorph is a free, smooth, and interactive meme generator built with **React** and **Tailwind CSS**.  
